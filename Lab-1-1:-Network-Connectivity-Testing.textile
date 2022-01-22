@@ -1,0 +1,19 @@
+What I did: Test simple network connectivity using Windows common command-line tools. Got introduced to concepts of IP addresses and hostnames.
+
+Useful commands:
+* 1
+* 2
+
+Any problems in Lab:
+ None
+
+Additional Questions:
+Record the following for the ipconfig, ping, tracert, and nslookup commands:
+* 
+What information does each command provide?
+
+* 
+How do you use each one?
+
+Document how you open a command prompt on Windows.
+
