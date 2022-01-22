@@ -1,19 +1,32 @@
 What I did: Test simple network connectivity using Windows common command-line tools. Got introduced to concepts of IP addresses and hostnames.
 
 Useful commands:
-* 1
-* 2
+* *ipconfig*
+* *ipconfig /all*
+* *ping*
+* *tracert 'website'*
+* *nslookup*
 
 Any problems in Lab:
- None
+None
 
 Additional Questions:
 Record the following for the ipconfig, ping, tracert, and nslookup commands:
-* 
-What information does each command provide?
 
-* 
+What information does each command provide?
+* *ipconfig* - Displays all current TCP/IP network configuration values and refreshes Dynamic Host Configuration Protocol and Domain Name System settings. Alos displays Internet Protocol version 4 (IPv4) and IPv6 addresses, subnet mask, and default gateway for all adapters.
+* *ipconfig /all* - Displays the full TCP/IP configuration for all adapters. Adapters can represent physical interfaces, such as installed network adapters, or logical interfaces, such as dial-up connections.
+* *ping* - Verifies IP-level connectivity to another TCP/IP computer by sending Internet Control Message Protocol (ICMP) echo Request messages. Also used to test both the computer name and the IP address of the computer.
+* *tracert 'website'* - Will report each router encountered between workstation and 'website'.
+* *nslookup* - Used to querying the Domain Name System (DNS) to obtain domain name or IP address mapping or for any other specific DNS record.
+
+
 How do you use each one?
+* *ipconfig* - type the command in the command prompt. The IP configurations should appear.
+* *ipconfig /all* - type the command in the command prompt. A more detailed description of the IP configurations appear.
+* *ping* - this command is followed by the IP gateway address. Additionally you can input website domains in place of the IP address. The command will still run.
+* *tracert 'website'* - this command is follow by a website domain. 
+* *nslookup* - input the command, after, it should prompt you to input a domain website with the indicator of '>'.
 
 Document how you open a command prompt on Windows.
-
+Click the magnifying glass in the bottom-left corner and type in 'cmd' to bring up the Command Prompt option.
