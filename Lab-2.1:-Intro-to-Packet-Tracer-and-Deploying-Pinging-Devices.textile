@@ -1,0 +1,16 @@
+What I did: Deploy network devices in Cisco Packet Tracer and cable network devices in Packet Tracer.
+
+Useful commands:
+
+Any problems in Lab:
+None
+
+Additional Questions:
+How do you deploy workstations and switches in Packet Tracer?
+* 
+
+How do connect these devices with cables?
+* 
+
+How do you access the command-line terminal on a Packet Tracer PC?
+* 
