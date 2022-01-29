@@ -1,0 +1,22 @@
+What I did: Gain an understanding of the role of MAC addresses in LAN communication and observe ARP communication. Additionally get introduced to basic features of Wireshark and traffic analysis.
+
+Useful commands:
+* *ping*
+* *ifconfig -a* (Linux)
+* *man 'command'*
+
+Any problems in Lab:
+None
+
+Additional Questions:
+How did you find the Ethernet interface to use for Wireshark?
+* When you open Wireshark, find the Ethernet interface you want to view, right-click and press ‘start capture’
+
+Did you use any filters to find your ping packets?
+* Yes, I used the 'imp' filter when trying to find my pinged packets.
+
+Where did you find the MAC addresses within the network packets?
+* I found the MAC addresses in the console of Wireshark. 
+
+Include any other commands you used, issues you encountered, and troubleshooting steps you took.
+* The manual command in linux was a useful command for me in this lab. When I was unsure of how the command is supposed to be written or implemented, it showed how to get the best use out of that command.
