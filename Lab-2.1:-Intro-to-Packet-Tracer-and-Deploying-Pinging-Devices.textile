@@ -1,16 +1,16 @@
 What I did: Deploy network devices in Cisco Packet Tracer and cable network devices in Packet Tracer.
 
 Useful commands:
-
+None
 Any problems in Lab:
 None
 
 Additional Questions:
 How do you deploy workstations and switches in Packet Tracer?
-* 
+* In the bottom part of the screen in Packet Tracer, there are various tools and components available to used to build your work station. From cables, routers and end devices. All are usable for you to build and deploy your workstation. 
 
 How do connect these devices with cables?
-* 
+* On the bottom left-hand corner of the application, there are various subsections of different components you can use and apply. For cables specifically, click the 'connections' lighting bolt and you're given various wires to use to connect.
 
 How do you access the command-line terminal on a Packet Tracer PC?
-* 
+* Click on the PC > Desktop Tab > Command Line Prompt > Opens (yay)
