@@ -1,0 +1,14 @@
+What I did: Gain an understanding of how ARP is used between a LAN, and recognize the basic flow of ARP and it's role of broadcasts.
+
+Useful commands:
+* *sudo ip neigh flush all*
+
+Any problems in Lab:
+None
+
+Additional Questions:
+How do you clear the ARP cache on Linux?
+* sudo ip neigh flush all
+
+What filter can you use to view ARP packets in your capture?
+* ARP filter
