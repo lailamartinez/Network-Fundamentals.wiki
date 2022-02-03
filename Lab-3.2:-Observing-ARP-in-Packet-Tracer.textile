@@ -1,0 +1,11 @@
+What I did: Became familiar with Cisco's network emulator tool - Packet Tracer and gain some more exposure to Address Resolution Protocol and Ethernet. Develop a deeper understanding of the relationship between these two protocols.
+Useful commands:
+* **
+
+Any problems in Lab:
+None
+
+Additional Questions:
+How do you assign IP addresses and subnet masks to PCs in Packet Tracer?
+How do you enter admin mode on the CLI in Packet Tracer?
+How can you view the MAC address table from the CLI in Packet Tracer?
