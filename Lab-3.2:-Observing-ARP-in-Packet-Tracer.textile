@@ -1,4 +1,5 @@
 What I did: Became familiar with Cisco's network emulator tool - Packet Tracer and gain some more exposure to Address Resolution Protocol and Ethernet. Develop a deeper understanding of the relationship between these two protocols.
+
 Useful commands:
 * **
 
