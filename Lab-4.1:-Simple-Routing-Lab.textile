@@ -9,7 +9,7 @@ None
 
 Additional Questions:
 How did you connect to the edge router?
-* 
+* Configure the IP address to the current gateway
 
 How did you configure the interfaces on your edge router?
 * Interfaces > Actions > config > 'Manually Define IP Address' > Assign IP
