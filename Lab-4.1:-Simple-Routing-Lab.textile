@@ -1,5 +1,4 @@
-What I did: Configure and and observe a simple routed network. Additionally, observe how the Layer 2 header changes as a packet crosses a router
-and recognize the role of the default gateway.
+What I did: Configure and and observe a simple routed network. Additionally, observe how the Layer 2 header changes as a packet crosses a router and recognize the role of the default gateway.
 
 Useful commands:
 None
