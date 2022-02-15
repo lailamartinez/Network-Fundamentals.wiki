@@ -1,0 +1,18 @@
+What I did: Binary review and how it applies to IP address/subnet numbers.
+
+Useful commands:
+None
+
+Any problems in Lab:
+None
+
+Additional Questions:
+How do you convert a single octet within an IP address from decimal to binary?
+* I write the decimal to binary conversions out (1, 2, 4, 8, 16, 32, 64, 128) and subtract the decimal from the places where it fits in the equation.
+ex: 74 decimal to binary: 74 - 64 = 10; 10 - 8 = 2; 2 - 2 = 0. *Binary representation: 0100 1010*
+
+How do you find the network and host ID within an IP address?
+* First *24 bits* of the IP address is the Network ID and the *last 8 bits* represent the Host ID
+
+How do you create a subnet ID within an IP address?
+* Take some bits from the host ID to use to create the subnet ID
