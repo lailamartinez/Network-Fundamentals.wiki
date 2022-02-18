@@ -8,8 +8,12 @@ None
 
 Additional Questions:
 * What steps would you take to subnet a network?
-
+Convert the bits to Binary > Calculate the subnet address > Find the host range > Calculate the total number of subnets and the hosts per subnet
 
 * Given a subnet network address, how would you determine...
 The broadcast address?
+It is based off of the subnet mask and IP address. You can determine the broadcast IP by taking the bit complement of the subnet mask. Then adding the subnet mask with the IP address.
+
 The range of usable IP addresses?
+The first usable IP address is *one above* the network address
+The last usable IP address is *one below* the broadcast address
