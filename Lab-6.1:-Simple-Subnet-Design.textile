@@ -1,0 +1,11 @@
+What I did: Go through the process for subnetting a /24 (Class C) network into 4 separate, equally sized subnetworks.
+
+Useful commands:
+None
+
+Any problems in Lab:
+None
+
+Additional Questions:
+If you must support X equal-sized subnets, how many bits do you need in your subnet ID?
+* Depending on the number of subnets you want to create, you need 32 bits in your subnet ID.
