@@ -8,4 +8,4 @@ None
 
 Additional Questions:
 If you must support X equal-sized subnets, how many bits do you need in your subnet ID?
-* By using the divide-in-half method: we can divide a network in half, increase the subnet mask by one (i.e., take the leftmost Host ID bit and add it to the very end of the Network ID). Resulting that the subnet will have half as many possible nodes. Keep dividing in half until you reach the desired number (x).
+* By using the **divide-in-half method**: we can divide a network in half, increase the subnet mask by one (i.e., take the leftmost Host ID bit and add it to the very end of the Network ID). Resulting that the subnet will have half as many possible nodes. Keep dividing in half until you reach the desired number (x).
