@@ -1,4 +1,4 @@
-What I did: Implement the subnet design for the scenario detailed in Lab 6-1 Simple Subnet Design
+What I did: Use a simplified model of the Foster 202 Lab, configure simple NAT (PAT) to access an Internet Web Server. Observe Layer 3 Header changes as a packet crosses a NAT router and configure Cisco router for IP masquerading using PAT.
 
 Useful commands:
 None
