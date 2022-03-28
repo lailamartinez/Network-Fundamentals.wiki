@@ -9,4 +9,4 @@ None
 Additional Questions:
 How do you enter a static route through the command-line interface? (i.e., what command do you use, and what information does the command include?)
 
-*
+* ip route (Network Address) (Subnet Mask) (Hop IP Address)
