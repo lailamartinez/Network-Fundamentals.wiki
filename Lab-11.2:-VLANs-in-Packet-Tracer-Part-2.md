@@ -8,4 +8,4 @@ None
 
 Additional Questions:
 What is required for devices on different VLANs to ping each other?
-* 
+* Routers
